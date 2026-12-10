@@ -1,11 +1,302 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <title>My Personal Site</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Michael B. Smith | Global Enterprise & AI Architect</title>
+  <style>
+    :root {
+      --primary: #0f172a;
+      --accent: #0284c7;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --border: #e2e8f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background-color: var(--bg);
+      color: var(--text-main);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+
+    .container {
+      max-width: 850px;
+      margin: 0 auto;
+    }
+
+    /* Header / Hero Card */
+    .hero {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 36px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      gap: 28px;
+      margin-bottom: 24px;
+    }
+
+    .profile-pic {
+      width: 125px;
+      height: 125px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--accent);
+      flex-shrink: 0;
+      background-color: #e2e8f0;
+    }
+
+    .hero-content h1 {
+      font-size: 1.9rem;
+      color: var(--primary);
+      letter-spacing: -0.02em;
+      margin-bottom: 4px;
+    }
+
+    .tagline {
+      font-size: 0.95rem;
+      font-weight: 600;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 12px;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.9rem;
+    }
+
+    .contact-links a {
+      color: var(--text-muted);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.2s;
+    }
+
+    .contact-links a:hover {
+      color: var(--accent);
+    }
+
+    /* Section Cards */
+    .section {
+      background: var(--card-bg);
+      border-radius: 12px;
+      padding: 30px 36px;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+      border: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+
+    h2 {
+      font-size: 1.25rem;
+      color: var(--primary);
+      border-bottom: 2px solid var(--bg);
+      padding-bottom: 10px;
+      margin-bottom: 18px;
+    }
+
+    p {
+      margin-bottom: 12px;
+      color: var(--text-main);
+    }
+
+    /* Expertise Tags */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background-color: #f0f9ff;
+      color: #0369a1;
+      border: 1px solid #bae6fd;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85rem;
+      font-weight: 500;
+    }
+
+    /* Experience Items */
+    .role {
+      margin-bottom: 22px;
+    }
+
+    .role:last-child {
+      margin-bottom: 0;
+    }
+
+    .role-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      flex-wrap: wrap;
+      margin-bottom: 6px;
+    }
+
+    .role-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      color: var(--primary);
+    }
+
+    .role-company {
+      font-weight: 600;
+      color: var(--accent);
+    }
+
+    .role-date {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      font-weight: 500;
+    }
+
+    ul {
+      padding-left: 20px;
+      margin-top: 8px;
+    }
+
+    li {
+      margin-bottom: 8px;
+      color: var(--text-main);
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      margin-top: 32px;
+    }
+
+    /* Mobile Responsive */
+    @media (max-width: 640px) {
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 28px 20px;
+      }
+      .contact-links {
+        justify-content: center;
+      }
+      .section {
+        padding: 24px 20px;
+      }
+    }
+  </style>
 </head>
 <body>
-  <h1>Hi, I’m Michael!</h1>
-  <p>Welcome to my first website.</p>
+
+  <div class="container">
+    <!-- Header Section -->
+    <header class="hero">
+      <!-- Replace 'profile.jpg' with your actual photo filename in GitHub -->
+      <img src="profile.jpg" alt="Michael B. Smith" class="profile-pic">
+      <div class="hero-content">
+        <h1>Michael B. Smith</h1>
+        <div class="tagline">Global Enterprise Architect &bull; AI/HPC &bull; Edge AI &bull; Multi-Cloud</div>
+        <div class="contact-links">
+          <a href="mailto:mbsmith7984@gmail.com">mbsmith7984@gmail.com</a>
+          <span>&bull;</span>
+          <a href="https://github.com" target="_blank">GitHub Profile</a>
+        </div>
+      </div>
+    </header>
+
+    <!-- Executive Summary -->
+    <section class="section">
+      <h2>Executive Summary</h2>
+      <p>
+        Customer-facing Global Enterprise Architect and technology strategist with 30+ years of experience designing, presenting, and supporting mission-critical enterprise solutions. Specializes in translating complex customer requirements into validated architectures for <strong>AI/HPC, Edge AI, Multi-Cloud, and Cloud-Adjacent</strong> initiatives across manufacturing, financial services, and telecommunications.
+      </p>
+      <p>
+        Proven track record connecting executive leadership with data scientists, data engineers, and platform teams to guide engagements from initial requirements through Proof of Concept (PoC), Proof of Value (PoV), and production deployment.
+      </p>
+    </section>
+
+    <!-- Core Expertise -->
+    <section class="section">
+      <h2>Core Expertise</h2>
+      <div class="tags">
+        <span class="tag">AI Solution Architecture</span>
+        <span class="tag">AI / HPC</span>
+        <span class="tag">Edge AI</span>
+        <span class="tag">Multi-Cloud &amp; Cloud Adjacency</span>
+        <span class="tag">PoC / PoV Demonstrations</span>
+        <span class="tag">GPU-as-a-Service (GPUaaS)</span>
+        <span class="tag">Systems Integration</span>
+        <span class="tag">Enterprise Cloud (IaaS/PaaS/SaaS)</span>
+        <span class="tag">Oracle Maximum Availability</span>
+        <span class="tag">Enterprise Storage &amp; Virtualization</span>
+        <span class="tag">High Availability &amp; Disaster Recovery</span>
+        <span class="tag">Executive Stakeholder Alignment</span>
+      </div>
+    </section>
+
+    <!-- Selected Career Highlights -->
+    <section class="section">
+      <h2>Career Highlights</h2>
+
+      <div class="role">
+        <div class="role-header">
+          <div>
+            <span class="role-title">Global Enterprise Architect</span> &mdash; <span class="role-company">Dell Technologies</span>
+          </div>
+          <span class="role-date">2017 &ndash; Present</span>
+        </div>
+        <ul>
+          <li>Develop customer-aligned solution architectures for Fortune 500 enterprises across manufacturing, financial services, and telecommunications.</li>
+          <li>Lead technical demonstration PoCs alongside Forward Deployed Engineer (FDE) teams, translating business requirements into validated AI/Edge and multi-cloud solution stacks.</li>
+          <li>Shaped a telecommunications AI transformation pursuit evolving from targeted edge GPU workloads into a phased <strong>GPU-as-a-Service (GPUaaS)</strong> and Token-as-a-Service strategy.</li>
+        </ul>
+      </div>
+
+      <div class="role">
+        <div class="role-header">
+          <div>
+            <span class="role-title">Master Principal &amp; Principal Sales Consultant</span> &mdash; <span class="role-company">Oracle Corporation</span>
+          </div>
+          <span class="role-date">2000 &ndash; 2017</span>
+        </div>
+        <ul>
+          <li>Architected private and hybrid cloud (IaaS, PaaS, SaaS) and Maximum Availability Architecture (RAC, Data Guard) solutions for major enterprise accounts.</li>
+          <li>Authored and delivered hands-on technical labs, workshops, and thought leadership sessions at Oracle OpenWorld, IOUG, and EMCworld.</li>
+          <li>Contributed to up to $30M in enterprise software license generation, including major wins in financial services ($13M) and electric utilities ($10M).</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section">
+      <h2>Education</h2>
+      <div class="role-header">
+        <div>
+          <span class="role-title">Civil Engineering</span> &mdash; <span class="role-company">University of Arizona</span>
+        </div>
+        <span class="role-date">Tucson, AZ</span>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2026 Michael B. Smith. Hosted on GitHub Pages.
+    </footer>
+  </div>
+
 </body>
 </html>
+
